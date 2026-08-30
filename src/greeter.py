@@ -6,3 +6,8 @@ def greet(name: str) -> str:
 def farewell(name: str) -> str:
     """Return a friendly farewell for name."""
     return f"Goodbye, {name}!"
+
+
+def scream(name: str) -> str:
+    """Return the greeting for name in all uppercase."""
+    return greet(name).upper()
